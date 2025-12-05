@@ -1,0 +1,15 @@
+BITRA is an AI-based chatbot developed for Bannari Amman Institute of Technology.
+It helps website visitors by answering common queries related to admissions, courses, fees, hostel, and contact details.
+The chatbot uses basic Natural Language Processing (NLP) to understand user queries in simple English.
+It works primarily as a retrieval-based chatbot with predefined responses stored in a knowledge database.
+BITRA performs intent detection to identify the category of each question (e.g., admission, course, department).
+The system includes a knowledge base containing information about college programs, departments, and facilities.
+The chatbot operates using a fixed workflow: user → NLP → intent classification → answer selection → response.
+It improves website navigation by giving quick answers without manual searching.
+BITRA provides 24/7 instant support, reducing the workload on administrative staff.
+It enhances the admission process by offering fast guidance to prospective students.
+The system uses rule-based templates for responses to ensure accuracy and consistency.
+BITRA features a simple, user-friendly chat interface on the BIT website.
+It does not use advanced generative AI like ChatGPT; instead, it matches questions to preset answers.
+The chatbot has limitations and may struggle with complex or unexpected queries.
+Overall, BITRA improves communication by delivering quick, reliable, and automated responses on the BIT website.
